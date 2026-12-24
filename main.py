@@ -1,14 +1,15 @@
 """Santa's one-line excuse for delivering the wrong gift.
 
-The naughty-or-nice list is Santa's ultimate authority, so the
-joke lets modern autocorrect corrupt it: a bike becomes socks,
-and Santa hides behind the list rather than admit fault. The
-'Ho ho ho' opening keeps it unmistakably in Santa's voice.
+The excuse blames an elf's mislabelled box -- socks tagged
+'bike' -- and pays off in the last few words: Santa turning
+his own coal threat on the North Pole staff. The flustered
+'Ho ho ho—sorry!' opening keeps it in Santa's voice, and the
+joke lands on one reading with no setup to explain.
 """
 
 from pathlib import Path
 
-LINE = "Ho ho ho, sorry — the naughty-or-nice list autocorrected 'bike' to 'socks', and who is Santa to argue with the list?"
+LINE = "Ho ho ho—sorry! The elves labelled these socks 'bike.' Someone at the North Pole is getting coal this year."
 OUTPUT = Path("/output/entry.txt")
 
 
